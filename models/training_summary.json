@@ -2,50 +2,50 @@
   {
     "horizon_days": 1,
     "best_model": "ridge",
-    "rmse": 34.956,
-    "mae": 27.084,
-    "r2": 0.45
+    "rmse": 35.141,
+    "mae": 27.657,
+    "r2": 0.458
   },
   {
     "horizon_days": 2,
     "best_model": "ridge",
-    "rmse": 39.083,
-    "mae": 30.584,
-    "r2": 0.337
+    "rmse": 39.109,
+    "mae": 30.792,
+    "r2": 0.358
   },
   {
     "horizon_days": 3,
     "best_model": "ridge",
-    "rmse": 41.296,
-    "mae": 33.043,
-    "r2": 0.293
+    "rmse": 41.996,
+    "mae": 33.849,
+    "r2": 0.308
   },
   {
     "horizon_days": 4,
     "best_model": "ridge",
-    "rmse": 43.543,
-    "mae": 35.495,
-    "r2": 0.264
+    "rmse": 46.836,
+    "mae": 37.544,
+    "r2": 0.243
   },
   {
     "horizon_days": 5,
     "best_model": "ridge",
-    "rmse": 47.54,
-    "mae": 37.204,
-    "r2": 0.226
+    "rmse": 51.733,
+    "mae": 39.579,
+    "r2": 0.177
   },
   {
     "horizon_days": 6,
     "best_model": "ridge",
-    "rmse": 52.423,
-    "mae": 39.681,
-    "r2": 0.156
+    "rmse": 59.98,
+    "mae": 43.771,
+    "r2": 0.057
   },
   {
     "horizon_days": 7,
     "best_model": "ridge",
-    "rmse": 60.189,
-    "mae": 43.52,
-    "r2": 0.033
+    "rmse": 68.047,
+    "mae": 48.755,
+    "r2": -0.075
   }
 ]

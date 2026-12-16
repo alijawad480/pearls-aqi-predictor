@@ -2,50 +2,50 @@
   {
     "horizon_days": 1,
     "best_model": "ridge",
-    "rmse": 61.958,
-    "mae": 46.412,
-    "r2": 0.33
+    "rmse": 62.573,
+    "mae": 47.161,
+    "r2": 0.328
   },
   {
     "horizon_days": 2,
     "best_model": "ridge",
-    "rmse": 70.345,
-    "mae": 54.64,
-    "r2": 0.139
+    "rmse": 70.208,
+    "mae": 53.874,
+    "r2": 0.129
   },
   {
     "horizon_days": 3,
     "best_model": "ridge",
-    "rmse": 75.914,
-    "mae": 59.763,
+    "rmse": 76.519,
+    "mae": 60.932,
     "r2": -0.034
   },
   {
     "horizon_days": 4,
     "best_model": "ridge",
-    "rmse": 82.108,
-    "mae": 66.648,
-    "r2": -0.198
+    "rmse": 81.553,
+    "mae": 66.054,
+    "r2": -0.194
   },
   {
     "horizon_days": 5,
     "best_model": "random_forest",
-    "rmse": 85.06,
-    "mae": 67.029,
-    "r2": -0.302
+    "rmse": 84.507,
+    "mae": 66.783,
+    "r2": -0.256
   },
   {
     "horizon_days": 6,
     "best_model": "random_forest",
-    "rmse": 84.749,
-    "mae": 67.141,
-    "r2": -0.262
+    "rmse": 84.364,
+    "mae": 67.796,
+    "r2": -0.244
   },
   {
     "horizon_days": 7,
-    "best_model": "random_forest",
-    "rmse": 84.611,
-    "mae": 67.327,
-    "r2": -0.246
+    "best_model": "xgboost",
+    "rmse": 83.26,
+    "mae": 65.705,
+    "r2": -0.203
   }
 ]
